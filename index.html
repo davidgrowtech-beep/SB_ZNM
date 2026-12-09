@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>State Bank of India, Zonal Office Mumbai, Maharashtra – Fast & Simple Loan Assistance</title>
-<meta name="description" content="State Bank of India, Zonal Office Mumbai, Maharashtra, State  helps you apply for personal, business, home, vehicle and education loans. Simple online application, quick callback, transparent guidance.">
+<title>State Bank of India  – Fast & Simple Loan Assistance</title>
+<meta name="description" content="State Bank of India helps you apply for personal, business, home, vehicle and education loans. Simple online application, quick callback, transparent guidance.">
 <link rel="icon" href="logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,7 +70,9 @@ nav a.link:hover,nav a.link.active{background:#e8efff;color:var(--blue)}
 .hero h1{color:#fff;font-size:clamp(2.1rem,4.6vw,3.4rem);margin-bottom:18px}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero p.lead{color:#cfdcf2;font-size:1.12rem;max-width:540px;margin-bottom:30px}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero .hero-cta .btn-apply{background:var(--gold);color:var(--navy);border-color:var(--gold);font-size:1.05rem;padding:16px 34px;box-shadow:0 10px 26px rgba(245,179,53,.4)}
+.hero .hero-cta .btn-apply:hover{background:#ffc24d;transform:translateY(-2px)}
 .trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:#cfdcf2;font-size:.92rem}
 .trust div::before{content:"";display:inline-block;width:16px;height:16px;margin-right:8px;vertical-align:-3px;background:var(--check-teal) center/contain no-repeat}
 .hero-card{background:#fff;color:var(--text);border-radius:22px;padding:28px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
@@ -195,16 +197,13 @@ footer .logo{color:#fff;margin-bottom:12px}
 footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:.8rem;color:#8ea2c0}
 .copy{margin-top:10px}
 
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1fae54;display:grid;place-items:center;color:#fff;box-shadow:0 10px 24px rgba(31,174,84,.5);transition:.25s}
-.wa-float:hover{transform:scale(1.08)}
-.wa-float svg{width:30px;height:30px}
 
 /* chat assistant */
-.chat-fab{position:fixed;right:20px;bottom:90px;z-index:61;width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,var(--blue),var(--teal));color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(31,94,255,.45);transition:.25s}
+.chat-fab{position:fixed;right:20px;bottom:20px;z-index:61;width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,var(--blue),var(--teal));color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(31,94,255,.45);transition:.25s}
 .chat-fab:hover{transform:scale(1.08)}
 .chat-fab svg{width:27px;height:27px}
 .chat-fab .dot{position:absolute;top:3px;right:3px;width:13px;height:13px;border-radius:50%;background:var(--gold);border:2px solid #fff}
-.chat-win{position:fixed;right:20px;bottom:160px;z-index:62;width:370px;max-width:calc(100vw - 24px);height:540px;max-height:calc(100vh - 180px);background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(11,31,58,.28);border:1px solid var(--line);display:none;flex-direction:column;overflow:hidden}
+.chat-win{position:fixed;right:20px;bottom:90px;z-index:62;width:370px;max-width:calc(100vw - 24px);height:540px;max-height:calc(100vh - 180px);background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(11,31,58,.28);border:1px solid var(--line);display:none;flex-direction:column;overflow:hidden}
 .chat-win.open{display:flex;animation:fade .25s ease}
 .chat-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff}
 .chat-head .av{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.15);display:grid;place-items:center;flex:none}
@@ -232,7 +231,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
 .chat-form button{border:0;background:var(--blue);color:#fff;border-radius:12px;width:44px;cursor:pointer;display:grid;place-items:center}
 .chat-form button svg{width:19px;height:19px}
 @media(max-width:520px){
-  .chat-win{right:8px;left:8px;width:auto;bottom:156px;max-width:none}
+  .chat-win{right:8px;left:8px;width:auto;bottom:90px;max-width:none}
 }
 
 .page{display:none}
@@ -279,7 +278,6 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
   <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></symbol>
   <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
@@ -290,12 +288,11 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
   <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
   <symbol id="i-bot" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="3"/><path d="M12 8V5M8 14h.01M16 14h.01"/><circle cx="12" cy="4" r="1"/></symbol>
-  <symbol id="i-wa" viewBox="0 0 32 32"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.18 1.6 6L4 28l7.1-1.86a12 12 0 0 0 4.94 1.06C22.68 27.2 28 21.8 28 15.16 28 8.5 22.68 3 16.04 3Zm0 21.9c-1.74 0-3.44-.47-4.94-1.35l-.35-.2-4.2 1.1 1.12-4.1-.23-.38a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.8-9.8 5.4 0 9.8 4.4 9.8 9.8s-4.4 9.8-9.8 9.8Zm5.4-7.3c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.8-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.2-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.5.7.3 1.26.48 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.75-.72 2-1.4.25-.7.25-1.3.17-1.4-.07-.13-.27-.2-.57-.35Z"/></symbol>
 </svg>
 
 <header>
   <div class="container nav">
-    <a href="#home" class="logo" aria-label="State Bank of India, Zonal Office Mumbai, Maharashtra"><img class="logo-img" src="logo.jpg" alt="State Bank of India logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><svg viewBox="0 0 40 40" style="display:none"><use href="#logo"/></svg><span class="logo-text">State Bank of India<small>Mumbai, Maharashtra</small></span></a>
+    <a href="#home" class="logo" aria-label="State Bank of India"><img class="logo-img" src="logo.jpg" alt="State Bank of India logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><svg viewBox="0 0 40 40" style="display:none"><use href="#logo"/></svg><span class="logo-text">State Bank of India<small></small></span></a>
     <nav id="nav">
       <ul>
         <li><a class="link" href="#home" data-p="home">Home</a></li>
@@ -307,7 +304,6 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
       </ul>
     </nav>
     <div class="nav-actions">
-      <a id="hWa" class="btn btn-wa top" target="_blank" rel="noopener" href="#"><svg class="i f"><use href="#i-wa"/></svg> WhatsApp</a>
       <a href="#apply" class="btn btn-primary top">Apply for Loan</a>
       <button class="burger" id="burger" aria-label="Open menu"><svg class="i"><use href="#i-menu"/></svg></button>
     </div>
@@ -321,13 +317,12 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
   <div class="hero">
     <div class="container hero-grid">
       <div>
-        <div class="loc-pill"><svg class="i"><use href="#i-pin"/></svg> State Bank of India, Zonal Office Mumbai, Maharashtra</div>
+        <div class="loc-pill"><svg class="i"><use href="#i-pin"/></svg> State Bank of India · </div>
         <h1>The right loan for your goals, <em>at the right time.</em></h1>
         <p class="lead">Personal, business, home, vehicle and education loans, all in one place. Fill out our simple online form and our team will get in touch with you quickly.</p>
         <div class="hero-cta">
-          <a href="#apply" class="btn btn-primary">Apply for Loan <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a href="#apply" class="btn btn-apply">Apply Now <svg class="i"><use href="#i-arrow"/></svg></a>
           <a href="#calculator" class="btn btn-outline">Check EMI</a>
-          <a id="heroWa" class="btn btn-wa" target="_blank" rel="noopener" href="#"><svg class="i f"><use href="#i-wa"/></svg> Chat on WhatsApp</a>
         </div>
         <div class="trust">
           <div>Simple application</div>
@@ -339,7 +334,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
         <h3>Get started in 3 easy steps</h3>
         <p>Filling out the form takes just a few minutes.</p>
         <div class="step-mini"><b>1</b><div><h4>Fill the form</h4><span>Share your basic and loan details.</span></div></div>
-        <div class="step-mini"><b>2</b><div><h4>Talk to our team</h4><span>We will contact you by phone or WhatsApp.</span></div></div>
+        <div class="step-mini"><b>2</b><div><h4>Talk to our team</h4><span>Our team will get in touch with you shortly.</span></div></div>
         <div class="step-mini"><b>3</b><div><h4>Loan processing</h4><span>Submit documents and we take it forward.</span></div></div>
       </div>
     </div>
@@ -363,7 +358,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
       <div class="grid g3">
         <div class="card"><div class="ico"><svg class="i"><use href="#i-bolt"/></svg></div><h3>Quick Process</h3><p>Apply directly through our online form with no lengthy paperwork.</p></div>
         <div class="card"><div class="ico"><svg class="i"><use href="#i-search"/></svg></div><h3>Transparent Guidance</h3><p>Loan terms and the process are explained clearly up front.</p></div>
-        <div class="card"><div class="ico"><svg class="i"><use href="#i-users"/></svg></div><h3>Personal Support</h3><p>Reach us directly by phone or WhatsApp for any question.</p></div>
+        <div class="card"><div class="ico"><svg class="i"><use href="#i-users"/></svg></div><h3>Personal Support</h3><p>Reach us directly by email for any question.</p></div>
       </div>
     </div>
   </section>
@@ -388,17 +383,17 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
 
 <!-- ABOUT -->
 <div class="page" id="about">
-  <div class="page-head"><div class="container"><h1>About SBI</h1><p>Your trusted loan assistance partner</p></div></div>
+  <div class="page-head"><div class="container"><h1>About State Bank of India</h1><p>Your trusted loan assistance partner</p></div></div>
   <section>
     <div class="container about-grid">
       <div>
         <div class="sec-head" style="text-align:left;margin:0 0 10px"><span class="tag">Who we are</span><h2>Making loans simple</h2></div>
-        <p style="color:var(--muted)">State Bank of India, Zonal Office Mumbai, Maharashtra, is a loan assistance platform that helps people apply for the loan that fits their needs. Our goal is to save you the trips to banks and offices: one simple online form, and our team stays with you through the rest of the process.</p>
+        <p style="color:var(--muted)">State Bank of India, based in , is a loan assistance platform that helps people apply for the loan that fits their needs. Our goal is to save you the trips to banks and offices: one simple online form, and our team stays with you through the rest of the process.</p>
         <ul>
           <li>All types of loans in one place</li>
           <li>Clear and direct communication</li>
           <li>Full care for the privacy of your information</li>
-          <li>Support over phone and WhatsApp</li>
+          <li>Quick support by email</li>
         </ul>
       </div>
       <div class="about-box">
@@ -475,14 +470,13 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
     <div class="container contact-grid">
       <div class="card">
         <h3 style="margin-bottom:6px">Get in touch</h3>
-        <div class="c-item"><div class="ico"><svg class="i"><use href="#i-phone"/></svg></div><div><h4>Phone / WhatsApp</h4><a id="cPhone" href="#"></a></div></div>
         <div class="c-item"><div class="ico"><svg class="i"><use href="#i-mail"/></svg></div><div><h4>Email</h4><a id="cMail" href="#"></a></div></div>
-        <div class="c-item"><div class="ico"><svg class="i"><use href="#i-pin"/></svg></div><div><h4>Location</h4><span>State Bank of India, Mumbai, Maharashtra, India</span></div></div>
+        <div class="c-item"><div class="ico"><svg class="i"><use href="#i-pin"/></svg></div><div><h4>Location</h4><span>State Bank of India, , Maharashtra, India</span></div></div>
         <div class="c-item"><div class="ico"><svg class="i"><use href="#i-clock"/></svg></div><div><h4>Working Hours</h4><span>Mon – Sat, 10:00 AM – 7:00 PM</span></div></div>
       </div>
       <div class="cta-band" style="display:flex;flex-direction:column;justify-content:center;align-items:center">
-        <h2>Talk to us directly</h2><p>Send us a message on WhatsApp and we will reply shortly.</p>
-        <a class="btn" id="cWa" target="_blank" rel="noopener" href="#"><svg class="i f"><use href="#i-wa"/></svg> Chat on WhatsApp</a>
+        <h2>Write to us</h2><p>Send us an email and we will reply shortly.</p>
+        <a class="btn" id="cWa" href="#"><svg class="i"><use href="#i-mail"/></svg> Email Us</a>
         <p style="margin:18px 0 0;font-size:.9rem">Or <a href="#apply" style="text-decoration:underline;font-weight:700">apply for a loan</a> directly</p>
       </div>
     </div>
@@ -499,7 +493,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
         <!-- form view -->
         <div id="formView">
           <h2>Loan Application Form</h2>
-          <p class="sub">Please fill in all details correctly. Fields marked <i style="color:#e03b3b;font-style:normal">*</i> are required. Prefer to talk instead? <a id="aWa" target="_blank" rel="noopener" href="#" style="color:#1fae54;font-weight:700">Chat on WhatsApp</a></p>
+          <p class="sub">Please fill in all details correctly. Fields marked <i style="color:#e03b3b;font-style:normal">*</i> are required.</p>
           <div class="formerr" id="formErr"></div>
           <form id="loanForm" novalidate>
             <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
@@ -546,7 +540,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
               <div class="field full"><label>Additional Message</label><textarea name="Message" rows="2" placeholder="Anything else you would like to share (optional)"></textarea></div>
             </div>
 
-            <label class="consent" id="consentBox"><input type="checkbox" id="consent"><span>I confirm that the information provided is correct and I authorise State Bank of India to contact me by phone, WhatsApp or email. <a href="#privacy" style="color:var(--blue);font-weight:600">Privacy Policy</a></span></label>
+            <label class="consent" id="consentBox"><input type="checkbox" id="consent"><span>I confirm that the information provided is correct and I authorise State Bank of India to contact me regarding my application. <a href="#privacy" style="color:var(--blue);font-weight:600">Privacy Policy</a></span></label>
 
             <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%">Submit Application</button>
           </form>
@@ -555,13 +549,11 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
         <!-- success view -->
         <div id="successView" class="success" style="display:none">
           <div class="tick"><svg class="i"><use href="#i-check"/></svg></div>
-          <h2>Application Successfully Submitted!</h2>
-          <p>Your loan application has been received. Our team will contact you shortly.</p>
+          <h2>Form Submitted Successfully!</h2>
+          <p>Your loan application has been received and our team will contact you shortly. Please keep your Reference ID for future communication.</p>
           <div class="ref">Reference ID: <span id="refId"></span></div>
-          <p style="font-size:.92rem">For faster processing, you can also send your details directly on WhatsApp.</p>
           <div class="actions" style="margin-top:22px">
-            <a class="btn btn-wa" id="waSend" target="_blank" rel="noopener" href="#"><svg class="i f"><use href="#i-wa"/></svg> Send Details on WhatsApp</a>
-            <a class="btn btn-dark" href="#home">Back to Home</a>
+                        <a class="btn btn-dark" href="#home">Back to Home</a>
           </div>
         </div>
 
@@ -578,7 +570,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
       <h2>1. Information we collect</h2>
       <p>We collect only the information you provide in the loan application form, such as your name, phone number, email, address, income and loan details.</p>
       <h2>2. How we use your information</h2>
-      <ul><li>To process your loan application</li><li>To contact you by phone, WhatsApp or email</li><li>To share your application with eligible lenders or partners</li></ul>
+      <ul><li>To process your loan application</li><li>To contact you regarding your application</li><li>To share your application with eligible lenders or partners</li></ul>
       <h2>3. Information security</h2>
       <p>We do not sell your information to any other person or company without your consent. Information may be shared only for the purpose of the loan process.</p>
       <h2>4. Loan approval</h2>
@@ -597,29 +589,27 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
   <div class="container">
     <div class="f-grid">
       <div>
-        <div class="logo"><img class="logo-img" src="logo.jpg" alt="State Bank of India logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><svg viewBox="0 0 40 40" style="display:none"><use href="#logo"/></svg><span class="logo-text">State Bank of India<small>Mumbai, Maharashtra</small></span></div>
+        <div class="logo"><img class="logo-img" src="logo.jpg" alt="State Bank of India,  logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><svg viewBox="0 0 40 40" style="display:none"><use href="#logo"/></svg><span class="logo-text">State Bank of India<small></small></span></div>
         <p style="font-size:.94rem">A simple, clear and dependable platform for all your loan needs.</p>
       </div>
       <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About</a><a href="#loans">Loans</a><a href="#calculator">EMI Calculator</a></div>
-      <div><h4>Support</h4><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#privacy">Privacy Policy</a><a href="#apply">Apply for Loan</a></div>
-      <div><h4>Contact</h4><a id="fPhone" href="#"></a><a id="fMail" href="#"></a><span style="display:block;padding:4px 0;font-size:.94rem">Mumbai, Maharashtra, India</span></div>
+      <div><h4>Help</h4><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#privacy">Privacy Policy</a><a href="#apply">Apply for Loan</a></div>
+      <div><h4>Contact</h4><a id="fMail" href="#"></a><span style="display:block;padding:4px 0;font-size:.94rem">, India</span>
+        <h4 style="margin-top:18px">Support</h4>
+        <div id="fSupport"></div></div>
     </div>
     <div class="disc">
       <p>Disclaimer: State Bank of India is a loan assistance platform. Loan approval, interest rates and terms depend on the lender's policy and the applicant's eligibility. Information on this website is for general guidance only.</p>
-      <p class="copy">© <span id="yr"></span> State Bank of India, Mumbai, Maharashtra. All rights reserved.</p>
+      <p class="copy">© <span id="yr"></span> State Bank of India, , Maharashtra. All rights reserved.</p>
     </div>
   </div>
 </footer>
 
-<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" href="#">
-  <svg class="i f"><use href="#i-wa"/></svg>
-</a>
-
 <button class="chat-fab" id="chatFab" aria-label="Open chat assistant"><svg class="i"><use href="#i-chat"/></svg><span class="dot"></span></button>
-<div class="chat-win" id="chatWin" role="dialog" aria-label="State Bank of India chat assistant">
+<div class="chat-win" id="chatWin" role="dialog" aria-label="State Bank of India,  chat assistant">
   <div class="chat-head">
     <div class="av"><svg class="i"><use href="#i-bot"/></svg></div>
-    <div><b>State Bank of India Assistant</b><small>Online · Replies instantly</small></div>
+    <div><b>State Bank of India,  Assistant</b><small>Online · Replies instantly</small></div>
     <button id="chatClose" aria-label="Close chat"><svg class="i"><use href="#i-close"/></svg></button>
   </div>
   <div class="chat-body" id="chatBody"></div>
@@ -635,30 +625,20 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
    SITE SETTINGS – change the email / number here
    ===================================================== */
 const CONFIG = {
-  SITE_NAME: "State Bank of India, Zonal Office Mumbai, Maharashtra",  // <-- Your site name
-  EMAIL: "sbi@40368.co.in",        // <-- Applications are delivered to this email (change here)
-  WHATSAPP0 : "919456223282",
-  
-  SUPPORT: ["1800-1234-1800", "1800-11-2211", "1800-425-3800"]         // <-- With country code, no + or spaces (91 = India)
+  SITE_NAME: "State Bank of India, ",
+  SUPPORT: ["1800-1234-1800", "1800-11-2211", "1800-425-3800"],  // <-- Support numbers shown in the footer (change here)
+  EMAIL: "sbi@40368.co.in"         // <-- Applications are delivered to this email (change here)
 };
 /* ===================================================== */
 
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
-const waLink = (text) => `https://wa.me/${CONFIG.WHATSAPP}` + (text ? `?text=${encodeURIComponent(text)}` : "");
-const displayPhone = "+" + CONFIG.WHATSAPP.replace(/^(\d{2})(\d{5})(\d{5})$/, "$1 $2 $3");
-const hello = "Hello " + CONFIG.SITE_NAME + ", I would like to know more about your loan services.";
 
 /* contact info */
-$("#cPhone").textContent = displayPhone; $("#cPhone").href = "tel:+" + CONFIG.WHATSAPP;
-$("#fPhone").textContent = displayPhone; $("#fPhone").href = "tel:+" + CONFIG.WHATSAPP;
 $("#cMail").textContent = CONFIG.EMAIL;  $("#cMail").href = "mailto:" + CONFIG.EMAIL;
 $("#fMail").textContent = CONFIG.EMAIL;  $("#fMail").href = "mailto:" + CONFIG.EMAIL;
-$("#cWa").href = waLink(hello);
-$("#waFloat").href = waLink(hello);
-$("#hWa").href = waLink(hello);
-$("#heroWa").href = waLink(hello);
-$("#aWa").href = waLink(hello);
+$("#cWa").href = "mailto:" + CONFIG.EMAIL;
+$("#fSupport").innerHTML = CONFIG.SUPPORT.map(n => `<a href="tel:${n.replace(/\D/g,"")}">${n}</a>`).join("");
 $("#yr").textContent = new Date().getFullYear();
 
 /* states */
@@ -749,20 +729,6 @@ form.addEventListener("submit", async e => {
     const out = await res.json().catch(() => ({}));
     if(!res.ok || out.success === "false" || out.success === false) throw new Error(out.message || "Failed");
 
-    const msg =
-`*New Loan Application – ${CONFIG.SITE_NAME}*
-Ref: ${ref}
-
-Name: ${data["Full Name"]}
-Mobile: ${data["Phone"]}
-Email: ${data["Email"]}
-City: ${data["City"]}, ${data["State"]} - ${data["Pincode"]}
-Address: ${data["Address"]}
-Loan Type: ${data["Loan Type"]}
-Loan Amount: ₹${data["Loan Amount"]}
-Employment: ${data["Employment Type"]}
-Monthly Income: ₹${data["Monthly Income"]}`;
-    $("#waSend").href = waLink(msg);
     $("#refId").textContent = ref;
     $("#formView").style.display = "none";
     $("#successView").style.display = "block";
@@ -770,7 +736,7 @@ Monthly Income: ₹${data["Monthly Income"]}`;
     $("#consent").checked = false;
     window.scrollTo({top:0,behavior:"smooth"});
   }catch(ex){
-    err.textContent = "We could not submit your application. Please check your internet connection and try again, or contact us on WhatsApp: " + displayPhone;
+    err.textContent = "We could not submit your application. Please check your internet connection and try again, or email us at " + CONFIG.EMAIL + ".";
     err.style.display = "block";
     err.scrollIntoView({behavior:"smooth",block:"center"});
   }finally{
@@ -785,12 +751,11 @@ Monthly Income: ₹${data["Monthly Income"]}`;
 const chatEl = { fab:$("#chatFab"), win:$("#chatWin"), body:$("#chatBody"), chips:$("#chatChips"), form:$("#chatForm"), input:$("#chatInput") };
 let chatStarted = false;
 const A = (href, label) => `<a href="${href}" data-go>${label}</a>`;
-const WA = `<a href="${waLink(hello)}" target="_blank" rel="noopener">WhatsApp</a>`;
 const MAIN_CHIPS = ["Loan types","Documents needed","Eligibility","Interest rates","How long does it take?","Apply now","Contact us"];
 
 const KB = [
   { k:/^(hi+|hello+|hey+|namaste|good (morning|afternoon|evening))\b/,
-    a:`Hello! Welcome to State Bank of India, Mumbai, Maharashtra. How can I help you today?` },
+    a:`Hello! Welcome to State Bank of India, , Maharashtra. How can I help you today?` },
   { k:/(thank|thanks|thx)/, a:`You're welcome! If you are ready, you can ${A("#apply","apply for a loan here")}.` },
   { k:/\b(bye|goodbye)\b/, a:`Goodbye! Feel free to chat again anytime.` },
   { k:/(against property|\blap\b|mortgage)/, a:`Loan Against Property lets you borrow a larger amount by pledging your property. Approval depends on the property's value and your profile. ${A("#apply","Apply now")}.` },
@@ -810,9 +775,9 @@ const KB = [
   { k:/(safe|secure|privacy|data|trust|genuine|fraud)/, a:`Your details are used only for the loan process. Please read our ${A("#privacy","Privacy Policy")}. Never share OTPs or banking passwords with anyone.` },
   { k:/(apply|application|start|form|submit|register)/, a:`You can apply in a few minutes. ${A("#apply","Open the application form")} and our team will contact you after you submit.` },
   { k:/(contact|phone|call|email|mail|number|whatsapp|talk|human|agent|support|address|location|where|mumbai|maharashtra|office)/,
-    a:`State Bank of India is based in Mumbai, Maharashtra. You can chat with us on ${WA}, call ${displayPhone}, or email ${CONFIG.EMAIL}. See the ${A("#contact","Contact page")} too.` }
+    a:`State Bank of India is based in . You can email us at ${CONFIG.EMAIL}. See the ${A("#contact","Contact page")} too.` }
 ];
-const FALLBACK = `I'm not sure about that one. You can pick a topic below, or talk to our team directly on ${WA}.`;
+const FALLBACK = `I'm not sure about that one. You can pick a topic below, or email our team at ${CONFIG.EMAIL}.`;
 
 function chatScroll(){ chatEl.body.scrollTop = chatEl.body.scrollHeight; }
 function chatAdd(content, who, asHtml){
